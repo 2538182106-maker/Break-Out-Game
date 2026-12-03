@@ -17,7 +17,7 @@
   "maxSpeed": 0.8,
   "lateGameWave": 40,
   "lateGameBurst": 0.02,
-  "baseDamage": 6.0,
+  "baseDamage": 566.0,
   "baseFireInterval": 0.5,
   "damagePerLevel": 0.04,
   "fireRatePerLevel": 0.01,

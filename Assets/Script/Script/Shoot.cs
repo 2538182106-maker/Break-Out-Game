@@ -24,7 +24,7 @@ public class Shoot : MonoBehaviour
 
     [Header("表现")]
     [Tooltip("开火回弹（挂在玩家可见模型上）")]
-    public Recoil recoil;
+    public Recoil recoil; 
 
     private float nextFireTime;
 
